@@ -8,10 +8,39 @@ st.set_page_config(
     layout="wide",
 )
 
-# Square icon for the top-left corner and collapsible sidebar
+# Force crisp black text and style secondary buttons (Export CSV) to match logo teal
+st.markdown(
+    """
+    <style>
+    .stApp, .stApp p, .stApp label, .stApp h1, .stApp h2, .stApp h3 {
+        color: #000000 !important;
+    }
+    [data-testid="stBaseButton-primary"] p, button[kind="primary"] p {
+        color: #FFFFFF !important;
+    }
+    [data-testid="stBaseButton-secondary"], button[kind="secondary"] {
+        border: 1.5px solid #0D7377 !important;
+        background-color: #FFFFFF !important;
+    }
+    [data-testid="stBaseButton-secondary"] p, button[kind="secondary"] p {
+        color: #0D7377 !important;
+        font-weight: 600 !important;
+    }
+    [data-testid="stBaseButton-secondary"]:hover, button[kind="secondary"]:hover {
+        background-color: #0D7377 !important;
+    }
+    [data-testid="stBaseButton-secondary"]:hover p, button[kind="secondary"]:hover p {
+        color: #FFFFFF !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+# Square icon in the collapsible sidebar & browser tab
 st.logo("icon.png", icon_image="icon.png", size="large")
 
-# Horizontal wordmark on the main page (replaces st.title("DermScreen"))
+# Horizontal wordmark on the main page (make sure st.title("DermScreen") is deleted)
 st.image("logo.png", width=380)
 st.caption(
     "In-silico percutaneous absorption (Potts–Guy / Cleek–Bunge), SMARTS skin sensitization screening, "
