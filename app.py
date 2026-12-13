@@ -6,6 +6,14 @@ st.set_page_config(
     page_title="DermScreen | Dermal Permeability & EU CosIng Auditor",
     layout="wide",
 )
+# Pins the logo to the upper-left corner and sidebar header
+st.logo(
+    "logo.png",
+    icon_image="icon.png",  # Optional square icon shown when the sidebar is closed
+    size="large",           # Options: "small" (20px), "medium" (24px), "large" (32px)
+)
+
+st.title("DermScreen")
 
 st.title("DermScreen")
 st.caption(
