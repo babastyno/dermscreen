@@ -4,22 +4,20 @@ from engine import audit_formulation_auto, build_chemical_space_figure
 
 st.set_page_config(
     page_title="DermScreen | Dermal Permeability & EU CosIng Auditor",
+    page_icon="icon.png",
     layout="wide",
 )
-# Pins the logo to the upper-left corner and sidebar header
-st.logo(
-    "logo.png",
-    icon_image="icon.png",  # Optional square icon shown when the sidebar is closed
-    size="large",           # Options: "small" (20px), "medium" (24px), "large" (32px)
-)
 
-st.title("DermScreen")
+# Square icon for the top-left corner and collapsible sidebar
+st.logo("icon.png", icon_image="icon.png", size="large")
 
-st.title("DermScreen")
+# Horizontal wordmark on the main page (replaces st.title("DermScreen"))
+st.image("logo.png", width=380)
 st.caption(
     "In-silico percutaneous absorption (Potts–Guy / Cleek–Bunge), SMARTS skin sensitization screening, "
     "and EU Regulation (EC) No 1223/2009 CosIng compliance auditor."
 )
+
 
 PRESETS = {
     "Brightening Serum (With Violations)": [
